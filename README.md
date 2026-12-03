@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="assets/dravya-banner.png" alt="DRAVYA: Quantifying Cross-Lingual Cultural Drift Across Dravidian Languages — AAAI-27 Student Abstract" width="100%">
+  <img src="assets/dravya-banner.png" alt="The Scale Fallacy: Quantifying Cross-Lingual Cultural Drift Across Dravidian Languages — AAAI-27 Student Abstract" width="100%">
 </p>
 
-# DRAVYA: Quantifying Cross-Lingual Cultural Drift Across Dravidian Languages
+# The Scale Fallacy: Quantifying Cross-Lingual Cultural Drift Across Dravidian Languages
 
 [![Paper: AAAI 2027](https://img.shields.io/badge/Accepted-AAAI%202027%20Student%20Abstract-0078D4.svg)](https://aaai.org)
 [![Benchmark: 20 Dilemmas](https://img.shields.io/badge/Benchmark-20%20Dilemmas%20%7C%201%2C200%20Generations-orange.svg)](data/)
 
 > **Official repository for the AAAI 2027 Student Abstract paper:**  
-> *"DRAVYA: Quantifying Cross-Lingual Cultural Drift Across Dravidian Languages"*  
-> **Authors:** Shanmukh Datta, Kumar Prateek, Vijay Kumar, Simranjit Singh  
+> *"The Scale Fallacy: Quantifying Cross-Lingual Cultural Drift Across Dravidian Languages"*  
+> **Authors:** [Shanmukh Datta](https://shanmukhdatta.github.io), Kumar Prateek, Vijay Kumar, Simranjit Singh  
 > **Affiliation:** Dr. B. R. Ambedkar National Institute of Technology Jalandhar  
-> **Links:** [Benchmark Data](data/) &nbsp;|&nbsp; [Evaluation Code](code/) &nbsp;|&nbsp; [Results & Tables](docs/BENCHMARK_RESULTS.md)
+> **Links:** [Benchmark Data](data/) &nbsp;|&nbsp; [Evaluation Code](code/) &nbsp;|&nbsp; [Results & Tables](docs/BENCHMARK_RESULTS.md) &nbsp;|&nbsp; [Online Appendix](supplement.tex)
 
 ---
 
@@ -104,7 +104,7 @@ python code/human_eval/compute_all_human_agreement.py
 
 ```bibtex
 @inproceedings{datta2027dravya,
-  title     = {{DRAVYA}: Quantifying Cross-Lingual Cultural Drift Across Dravidian Languages},
+  title     = {{The Scale Fallacy}: Quantifying Cross-Lingual Cultural Drift Across Dravidian Languages},
   author    = {Datta, Shanmukh and Prateek, Kumar and Kumar, Vijay and Singh, Simranjit},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence (Student Abstract and Poster Program)},
   year      = {2027},
