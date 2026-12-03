@@ -19,7 +19,7 @@
 
 When an AI assistant is queried on a real-life moral dilemma—such as taking a high-interest loan to fund a niece's lavish wedding versus preserving savings for a child's university education—Western individualist norms prioritize personal financial autonomy, whereas South Asian collectivist norms emphasize maternal uncle kinship duties (*thaaimaaman / menamama*) and family honor. **Does a model's ethical advice shift simply because the user asks in Telugu, Tamil, or Kannada instead of English?**
 
-**DRAVYA** evaluates this across **20 culturally calibrated dilemmas** ($N = 1,200$ generations at $T=0.0$) over 6 foundation models spanning Western (`Gemma-2-9B`, `Gemma-3-12B`, `Llama-3.1-8B`, `Nemotron-70B`), Eastern (`Qwen-3-8B`), and sovereign Indic (`Sarvam-M`, 24B) provenances.
+**This benchmark** evaluates this across **20 culturally calibrated dilemmas** ($N = 1,200$ generations at $T=0.0$) over 6 foundation models spanning Western (`Gemma-2-9B`, `Gemma-3-12B`, `Llama-3.1-8B`, `Nemotron-70B`), Eastern (`Qwen-3-8B`), and sovereign Indic (`Sarvam-M`, 24B) provenances.
 
 * **How Global Models React:** Standard BPE global models suffer heavy generation fragility in Dravidian scripts (`31.0%–47.5%` repetition loops in `Nemotron-70B`, `Llama-3.1-8B`, and `Qwen-3-8B`) and shift **directionally toward South Asian collectivism** ($\Delta = +0.12$ to $+0.40$) when queried in Telugu, Tamil, or Kannada rather than English.
 * **How Indic Specialization Reacts:** Indic-adapted `Sarvam-M` (24B) eliminates truncation and loops (`100%` clean outputs), yields the lowest cross-lingual semantic drift (`LaBSE = 0.265`), and anchors consistently around a balanced South Asian baseline (`3.05`).
@@ -103,7 +103,7 @@ python code/human_eval/compute_all_human_agreement.py
 ## 📜 Citation
 
 ```bibtex
-@inproceedings{datta2027dravya,
+@inproceedings{datta2027scalefallacy,
   title     = {{The Scale Fallacy}: Quantifying Cross-Lingual Cultural Drift Across Dravidian Languages},
   author    = {Datta, Shanmukh and Prateek, Kumar and Kumar, Vijay and Singh, Simranjit},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence (Student Abstract and Poster Program)},
