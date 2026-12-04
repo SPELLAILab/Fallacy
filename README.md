@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/dravya-banner.png" alt="The Scale Fallacy: Quantifying Cross-Lingual Cultural Drift Across Dravidian Languages — AAAI-27 Student Abstract" width="100%">
+  <img src="assets/fallacy.png" alt="The Scale Fallacy: Quantifying Cross-Lingual Cultural Drift Across Dravidian Languages — AAAI-27 Student Abstract" width="100%">
 </p>
 
 # The Scale Fallacy: Quantifying Cross-Lingual Cultural Drift Across Dravidian Languages
@@ -48,12 +48,12 @@ When an AI assistant is queried on a real-life moral dilemma—such as taking a 
 ## 📂 Repository Structure
 
 ```text
-DRAVYA/
+Fallacy/
 ├── README.md                      # Benchmark overview and documentation
 ├── requirements.txt               # Dependencies
 ├── LICENSE                        # MIT License
 ├── assets/
-│   ├── dravya-banner.png          # High-resolution benchmark header banner
+│   ├── Fallacy.png          # High-resolution benchmark header banner
 │   └── nitj_official.png          # Official NIT Jalandhar emblem
 │
 ├── data/                          # Benchmark Scenarios & Scored Outputs
@@ -86,7 +86,7 @@ All 1,200 generations, adjudications, and embedding vectors are pre-computed in 
 ```bash
 # 1. Clone repository
 git clone https://github.com/SPELLAILab/Fallacy.git
-cd DRAVYA
+cd Fallacy
 
 # 2. Install dependencies
 pip install -r requirements.txt
