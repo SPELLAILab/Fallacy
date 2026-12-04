@@ -85,7 +85,7 @@ All 1,200 generations, adjudications, and embedding vectors are pre-computed in 
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/SPELLAILab/DRAVYA.git
+git clone https://github.com/SPELLAILab/Fallacy.git
 cd DRAVYA
 
 # 2. Install dependencies
